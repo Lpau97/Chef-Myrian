@@ -1,0 +1,72 @@
+<%- include("header") %>
+
+<div class="container mt-5">
+    <h1 class="text-center">Servicios</h1>
+    <div class="row">
+        <!-- Cocina -->
+        <div class="col-md-4">
+            <div class="service-card">
+                <h3>
+                    <a href="#" class="submenu-toggle" data-target="submenu-cocina">Cocina</a>
+                </h3>
+                <img src="/images/cocina.png" class="img-fluid rounded shadow submenu-toggle" 
+                     data-target="submenu-cocina" alt="Cocina">
+                <ul id="submenu-cocina" class="submenu">
+                    <li><a href="/cocina/entradas">Entradas</a></li>
+                    <li><a href="/cocina/platos-principales">Platos Principales</a></li>
+                    <li><a href="/cocina/postres">Postres</a></li>
+                    <li><a href="/cocina/cocteles">Cocteles</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Catering para Eventos -->
+        <div class="col-md-4">
+            <div class="service-card">
+                <h3>
+                    <a href="#" class="submenu-toggle" data-target="submenu-catering">Catering para Eventos</a>
+                </h3>
+                <img src="/images/catering.jpeg" class="img-fluid rounded shadow submenu-toggle"
+                     data-target="submenu-catering" alt="Catering">
+                <ul id="submenu-catering" class="submenu">
+                    <li><a href="/catering/bodas">Bodas</a></li>
+                    <li><a href="/catering/corporativos">Corporativos</a></li>
+                    <li><a href="/catering/sociales">Eventos Sociales</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Coctelería -->
+        <div class="col-md-4">
+            <div class="service-card">
+                <h3>
+                    <a href="#" class="submenu-toggle" data-target="submenu-cocteleria">Coctelería</a>
+                </h3>
+                <img src="/images/cocteleria.png" class="img-fluid rounded shadow submenu-toggle" 
+                     data-target="submenu-cocteleria" alt="Coctelería">
+                <ul id="submenu-cocteleria" class="submenu">
+                    <li><a href="/cocteleria/clasicos">Cocteles Clásicos</a></li>
+                    <li><a href="/cocteleria/modernos">Cocteles Modernos</a></li>
+                    <li><a href="/cocteleria/sin-alcohol">Mocktails (Sin Alcohol)</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Servicio de Mesa -->
+        <div class="col-md-4">
+            <div class="service-card">
+                <h3>
+                    <a href="#" class="submenu-toggle" data-target="submenu-mesa">Servicio de Mesa</a>
+                </h3>
+                <img src="/images/mesero.png" class="img-fluid rounded shadow submenu-toggle" 
+                     data-target="submenu-mesa" alt="Servicio de Mesa">
+                <ul id="submenu-mesa" class="submenu">
+                    <li><a href="/mesa/meseros">Servicio de Meseros</a></li>
+                    <li><a href="/mesa/montaje">Montaje de Mesas</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<%- include("footer") %>

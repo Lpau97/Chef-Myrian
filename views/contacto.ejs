@@ -1,0 +1,50 @@
+<%- include("header") %>
+
+<div class="container mt-5">
+    <h1 class="text-center">Contactanos</h1>
+    <p class="text-center">¿Tienes preguntas o quieres contratar nuestros servicios?</p>
+    <p class="text-left"> Escríbenos o contáctanos directamente.</p>
+
+    <div class="row">
+        <!-- Formulario de Contacto -->
+        <div class="col-md-6">
+            <form action="/send-message" method="POST">
+                <div class="mb-3">
+                    <label class="form-label">Nombre</label>
+                    <input type="text" name="nombre" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Correo Electrónico</label>
+                    <input type="email" name="email" class="form-control" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Mensaje</label>
+                    <textarea name="mensaje" class="form-control" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Enviar Mensaje</button>
+            </form>
+        </div>
+
+        <!-- Información de Contacto -->
+        <div class="col-md-6">
+            <h3>Información de Contacto</h3>
+            <p><strong>Email:</strong> managumbla@gmail.com</p>
+            <p><strong>Teléfono:</strong> <a href="tel:+593992482885">+593 992 482 885</a></p>
+            <p><strong>Dirección:</strong> Calle Gastronómica 123, Quito, Ecuador</p>
+
+            <!-- Mapa de Ubicación -->
+            <div class="map-container mt-3">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d423286.2740577239!2d-74.2598676847991!3d40.69714942226792!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c250b67313b789%3A0x51528f342f0e5b72!2sNew%20York%2C%20EE.%20UU.!5e0!3m2!1ses!2sec!4v1649294737601!5m2!1ses!2sec" 
+                    width="100%" 
+                    height="250" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </div>
+</div>
+
+<%- include("footer") %>

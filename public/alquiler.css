@@ -1,0 +1,72 @@
+/* Estilos generales para centrar la página */
+.alquiler-page {
+    width: 100%;
+    height: 100vh; /* Ocupa toda la pantalla */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Contenedor del formulario */
+.alquiler-form {
+    width: 100%;
+    max-width: 600px; /* Ajusta el ancho máximo */
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Campo de ingreso de cantidad */
+.alquiler-page input[type="number"] {
+    width: 100px; /* Tamaño adecuado */
+    padding: 8px;
+    font-size: 16px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+/* Centrar el valor total */
+.alquiler-page .form-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+
+/* Estilo del total general */
+.alquiler-page #total-general {
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 10px;
+    background-color: #f1f1f1;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    width: 180px; /* Ajuste de tamaño */
+}
+
+/* Ajuste para las filas de la tabla */
+.alquiler-table {
+    width: 100%;
+    max-width: 800px;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+.alquiler-table th, .alquiler-table td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .alquiler-form {
+        width: 90%;
+    }
+}

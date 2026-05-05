@@ -1,0 +1,85 @@
+<%- include("header") %>
+
+<link rel="stylesheet" href="/alquiler.css">
+
+<div class="d-flex justify-content-center align-items-center vh-100">
+    <div class="container w-50 p-4 bg-white shadow rounded">
+        <h2 class="text-center mb-4">Alquiler de Vajillas Premium</h2>
+        <p class="text-center text-muted">Ofrecemos vajillas y cristalería de alta calidad para tus eventos especiales.</p>
+
+        <form id="cotizar-form" class="mt-4">
+            <div class="table-responsive">
+                <table class="table table-bordered text-center">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Artículo</th>
+                            <th>Precio</th>
+                            <th>Cantidad</th>
+                            <th>Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Plato de porcelana</td>
+                            <td>$2.00</td>
+                            <td><input type="number" id="plato" name="plato" min="0" value="0" class="form-control cantidad text-center" onchange="calcularTotal()" oninput="validarInput(this)"></td>
+                            <td id="total-plato">$0.00</td>
+                        </tr>
+                        <tr>
+                            <td>Copa de vino</td>
+                            <td>$1.50</td>
+                            <td><input type="number" id="copa" name="copa" min="0" value="0" class="form-control cantidad text-center" onchange="calcularTotal()" oninput="validarInput(this)"></td>
+                            <td id="total-copa">$0.00</td>
+                        </tr>
+                        <tr>
+                            <td>Juego de cubiertos</td>
+                            <td>$3.00</td>
+                            <td><input type="number" id="cubiertos" name="cubiertos" min="0" value="0" class="form-control cantidad text-center" onchange="calcularTotal()" oninput="validarInput(this)"></td>
+                            <td id="total-cubiertos">$0.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="form-group mt-3 text-center">
+                <label for="total-general"><strong>Total general:</strong></label>
+                <input type="text" id="total-general" class="form-control w-50 mx-auto text-center font-weight-bold" value="$0.00" disabled>
+            </div>
+
+            <div class="form-group mt-4">
+                <button type="submit" class="btn btn-success btn-lg w-100">Cotizar</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<%- include("footer") %>
+
+<script>
+    function calcularTotal() {
+        const plato = parseInt(document.getElementById("plato").value) || 0;
+        const copa = parseInt(document.getElementById("copa").value) || 0;
+        const cubiertos = parseInt(document.getElementById("cubiertos").value) || 0;
+
+        const precioPlato = 2.00;
+        const precioCopa = 1.50;
+        const precioCubiertos = 3.00;
+
+        const totalPlato = plato * precioPlato;
+        const totalCopa = copa * precioCopa;
+        const totalCubiertos = cubiertos * precioCubiertos;
+
+        document.getElementById("total-plato").textContent = "$" + totalPlato.toFixed(2);
+        document.getElementById("total-copa").textContent = "$" + totalCopa.toFixed(2);
+        document.getElementById("total-cubiertos").textContent = "$" + totalCubiertos.toFixed(2);
+
+        const totalGeneral = totalPlato + totalCopa + totalCubiertos;
+        document.getElementById("total-general").value = "$" + totalGeneral.toFixed(2);
+    }
+
+    function validarInput(input) {
+        if (input.value < 0) {
+            input.value = 0;
+        }
+    }
+</script>

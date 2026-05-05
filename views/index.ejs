@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Chef Myri - Profesional en Gastronomía</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/style.css">
+    <!-- Importación de Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+    <style>
+        /* Personalización del encabezado */
+        .hero-section {
+            background: url('/images/perfil1.jpg') no-repeat center center;
+            background-size: cover;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .hero-section h1 {
+            font-size: 3rem;
+            font-weight: bold;
+        }
+
+        .hero-section p {
+            font-size: 1.25rem;
+        }
+
+        /* Efecto hover en las imágenes */
+        .img-thumbnail:hover {
+            transform: scale(1.05);
+            transition: transform 0.3s ease;
+        }
+
+        /* Personalización de pie de página */
+        footer {
+            background-color: #212529;
+        }
+
+        /* Estilos para la flecha */
+        .scroll-down {
+            position: absolute;
+            bottom: 30px; /* Ajusta la distancia desde el fondo */
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 3rem; /* Aumentamos el tamaño de la flecha */
+            color: #FFD700; /* Color dorado */
+            animation: bounce 1.5s infinite;
+            cursor: pointer;
+        }
+
+        @keyframes bounce {
+            0% {
+                transform: translateX(-50%) translateY(0);
+            }
+            50% {
+                transform: translateX(-50%) translateY(-15px); /* Aumentamos el salto */
+            }
+            100% {
+                transform: translateX(-50%) translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Encabezado con imagen de fondo -->
+    <header class="hero-section text-white text-center">
+        <div class="container">
+            <h1 class="display-4">Bienvenido a la web de la Chef "Myri"</h1>
+            <p class="lead">Gastronomía de alta calidad para eventos especiales</p>
+        </div>
+        <!-- Flecha de desplazamiento hacia abajo -->
+        <div class="scroll-down">
+            <i class="bi bi-arrow-down-circle"></i>
+        </div>
+    </header>
+
+    <!-- Menú de Navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="/">Chef Mirian</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="/chef">Acerca de Mí</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/recetas">Recetas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/galeria">Galería</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/alquiler">Alquiler de Vajillas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección de Presentación -->
+    <section class="container my-5 text-center">
+        <p class="lead mb-4">Chef profesional con años de experiencia en la alta cocina, especializándose en catering, repostería y coctelería. Con un enfoque especial en la creación de experiencias gastronómicas memorables.</p>
+        <img src="/images/chef.jpg" class="rounded-circle img-thumbnail mb-4" alt="Chef Myri" width="400">
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3">
+        <p>&copy; 2025 Chef Mirian | Todos los derechos reservados</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
